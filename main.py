@@ -1,4 +1,8 @@
-"""One spreadsheet formula that saves an hour, written to entry.txt."""
+"""One spreadsheet formula that saves an hour, written to entry.txt.
+
+FILTER drops blanks, TRIM cleans the padding, UNIQUE dedupes and SORT
+orders the spill: four chores that used to be an hour of clicking.
+"""
 
 import os
 from pathlib import Path
